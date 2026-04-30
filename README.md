@@ -129,11 +129,15 @@ print("\nName:SANDHIYA R")
 print("Register No: 212223240146")
 print(f'Predicted class for sample input: {predicted_class_label}')
 print(f'Actual class for sample input: {iris.target_names[y_test[5].item()]}')
+
 ```
+
 ## OUTPUT:
 <img width="677" height="435" alt="image" src="https://github.com/user-attachments/assets/abfc15a6-ea2c-42b7-bbc7-98e26046a785" />
+
 ## Classification report:
 <img width="845" height="352" alt="image" src="https://github.com/user-attachments/assets/c993ba8d-3d99-4e35-a45c-df3b6bbe5365" />
+
 ## Result:
 Thus, a neural network classification model was successfully developed and trained using PyTorch.
 
